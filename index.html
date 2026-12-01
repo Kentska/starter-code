@@ -15,8 +15,161 @@
   </head>
 
   <body>
-    <div class="content-grid">
-      <!-- SVGs -->
+    <div class="wrapper">
+     
+
+      <!-- Header -->
+      <header class="header">
+        <div class="header-wrapper">
+          <a href="#" class="logo">
+            <!-- logo icon -->
+            <svg
+              width="32"
+              height="32"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true"
+            >
+              <path
+                d="M12 2c-.4 2.3-1.8 3.7-4.1 4.1C10.2 6.5 11.6 7.9 12 10.2c.4-2.3 1.8-3.7 4.1-4.1-2.3-.4-3.7-1.8-4.1-4.1zM6 10c-.3 1.7-1.3 2.7-3 3 1.7.3 2.7 1.3 3 3 .3-1.7 1.3-2.7 3-3-1.7-.3-2.7-1.3-3-3zm12 2c-.3 1.7-1.3 2.7-3 3 1.7.3 2.7 1.3 3 3 .3-1.7 1.3-2.7 3-3-1.7-.3-2.7-1.3-3-3z"
+              />
+            </svg>
+            <span class="logo-text">Evently</span>
+          </a>
+          <nav class="header-nav">
+            <ul>
+              <li><a href="#" aria-current="page">Hem</a></li>
+              <li><a href="#">Evenemang</a></li>
+              <li><a href="#">Kategorier</a></li>
+              <li><a href="#">Om oss</a></li>
+              <li><a href="#">Kontakt</a></li>
+            </ul>
+          </nav>
+		  <div class="header-actions">
+          <a href="#" class="spyglass">
+            <!-- spyglass icon -->
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </a>
+          <button type="button" class="btn-signup">Skapa konto</button>
+          <button
+            type="button"
+            class="btn-hamburger"
+            aria-label="Öppna meny"
+          >
+            <!-- hamburger icon -->
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <line x1="4" y1="12" x2="20" y2="12"></line>
+              <line x1="4" y1="6" x2="20" y2="6"></line>
+              <line x1="4" y1="18" x2="20" y2="18"></line>
+            </svg>
+          </button>
+
+        </div>
+      </header>
+
+      <!-- Main content -->
+      <main>
+		<section class="hero">
+			<div class="hero-wrapper">
+				<div class="hero-content">
+        <p class="hero-tagline">Upptäck. Upplev. Minns.</p>
+		<h1>Hitta lokala evenemang du kommer älska</h1>
+		<p class="hero-description">Från konserter och marknader till workshops och familjeaktiviteter. Upptäck
+        vad som händer nära dig.</p>
+        <div class="hero-actions">
+		 <a class="btn-primary" href="#">Utforska evenemang</a>
+		 <a class="btn-secondary" href="#">Se helgens tips</a>
+        </div>
+		</div>
+		<figure class="hero-figures">
+		<img class="figure-1" src="https://picsum.photos/id/41/200/200" alt="waterdrops">
+		<img class="figure-2" src="https://picsum.photos/id/42/200/200" alt="cafe">
+		<img class="figure-3" src="https://picsum.photos/id/43/200/200" alt="cityscape">
+		</figure>
+		</div>
+		</section>
+
+		<section class="search">
+		<div class="search-wrapper">
+		<h2>Hitta rätt evenemang</h2> 
+		<form class="search-form">
+			<div class="form-group"><label for="search">Sökord</label>
+			<input type="text" id="search" name="search"
+			placeholder="Sök på t.ex. konsert, yoga...">
+			</div>
+			<div class="form-group">
+			<label for="category">Kategori</label>
+			<select id="category" name="category">
+				<option>Alla kategorier</option>
+				<option>Konsert</option>
+				<option>Marknad</option>
+				<option>Workshop</option>
+				<option>Familj</option>
+				<option>Sport / Hälsa</option>
+			</select>
+			</div>
+			<div class="form-group">
+			<label for="date">Datum</label>
+			<input type="date" id="date" name="date">
+			</div>
+			<button class="btn-search" type="submit">Sök evenemang</button>
+		</form>
+		</div>
+		</section>
+
+		<section class="popular">
+		Populära evenemang Se alla
+        evenemang Indie Night med Nova Sun Konsert 24 maj Pustervik, Göteborg
+        Vårmarknad i Slottsskogen Marknad 25 maj Slottsskogen, Göteborg
+        Keramikkurs för nybörjare Workshop 27 maj Studio Lera, Göteborg
+        Barnteater: Den lilla sjöjungfrun Familj 31 maj Folkteatern, Göteborg
+        Morgonlöpning & frukost Sport 1 juni Slottsskogen, Göteborg Jazzkväll på
+        Vasateatern Konsert 3 juni Vasateatern, Göteborg
+		</section>
+
+		<section class="free">
+		Gratis & prisvärt Hitta
+        massor av evenemang som är gratis eller snälla mot plånboken. För alla
+        åldrar Aktiviteter för både stora och små - hitta något som passar hela
+        familjen. Nära dig Upptäck evenemang i ditt område och stöd lokala
+        arrangörer.
+		</section>
+      </main>
+
+      <!-- Footer -->
+      <footer>
+        Evently Evently samlar lokala evenemang så att du enkelt kan upptäcka,
+        planera och dela upplevelser som berikar din vardag. Utforska Alla
+        evenemang Kategorier Helgens tips Populära Om Evently Om oss För
+        arrangörer Vanliga frågor Nyheter Kontakt info@evently.se 031-123 45 67
+        Stora Badhusgatan 18 411 21 Göteborg
+      </footer>
+    </div>
+	 <!-- SVGs -->
 
 
       <!-- heart icon -->
@@ -141,107 +294,6 @@
           d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"
         ></path>
       </svg>
-
-      <!-- Header -->
-      <header class="header">
-        <div class="header-wrapper">
-          <a href="#" class="logo">
-            <!-- logo icon -->
-            <svg
-              width="32"
-              height="32"
-              viewBox="0 0 24 24"
-              fill="currentColor"
-              xmlns="http://www.w3.org/2000/svg"
-              aria-hidden="true"
-            >
-              <path
-                d="M12 2c-.4 2.3-1.8 3.7-4.1 4.1C10.2 6.5 11.6 7.9 12 10.2c.4-2.3 1.8-3.7 4.1-4.1-2.3-.4-3.7-1.8-4.1-4.1zM6 10c-.3 1.7-1.3 2.7-3 3 1.7.3 2.7 1.3 3 3 .3-1.7 1.3-2.7 3-3-1.7-.3-2.7-1.3-3-3zm12 2c-.3 1.7-1.3 2.7-3 3 1.7.3 2.7 1.3 3 3 .3-1.7 1.3-2.7 3-3-1.7-.3-2.7-1.3-3-3z"
-              />
-            </svg>
-            <span class="logo-text">Evently</span>
-          </a>
-          <nav class="header-nav">
-            <ul>
-              <li><a href="#" aria-current="page">Hem</a></li>
-              <li><a href="#">Evenemang</a></li>
-              <li><a href="#">Kategorier</a></li>
-              <li><a href="#">Om oss</a></li>
-              <li><a href="#">Kontakt</a></li>
-            </ul>
-          </nav>
-		  <div class="header-actions">
-          <a href="#" class="spyglass">
-            <!-- spyglass icon -->
-            <svg
-              width="20"
-              height="20"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              aria-hidden="true"
-            >
-              <circle cx="11" cy="11" r="8"></circle>
-              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-            </svg>
-          </a>
-          <button type="button" class="btn-signup">Skapa konto</button>
-          <button
-            type="button"
-            class="btn-hamburger"
-            aria-label="Öppna meny"
-          >
-            <!-- hamburger icon -->
-            <svg
-              width="24"
-              height="24"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              aria-hidden="true"
-            >
-              <line x1="4" y1="12" x2="20" y2="12"></line>
-              <line x1="4" y1="6" x2="20" y2="6"></line>
-              <line x1="4" y1="18" x2="20" y2="18"></line>
-            </svg>
-          </button>
-
-        </div>
-      </header>
-
-      <!-- Main content -->
-      <main>
-        Upptäck. Upplev. Minns. Hitta lokala evenemang du kommer älska Från
-        konserter och marknader till workshops och familjeaktiviteter. Upptäck
-        vad som händer nära dig. Utforska evenemang Se helgens tips Hitta rätt
-        evenemang Sökord Kategori Alla kategorier Konsert Marknad Workshop
-        Familj Sport / Hälsa Datum Sök evenemang Populära evenemang Se alla
-        evenemang Indie Night med Nova Sun Konsert 24 maj Pustervik, Göteborg
-        Vårmarknad i Slottsskogen Marknad 25 maj Slottsskogen, Göteborg
-        Keramikkurs för nybörjare Workshop 27 maj Studio Lera, Göteborg
-        Barnteater: Den lilla sjöjungfrun Familj 31 maj Folkteatern, Göteborg
-        Morgonlöpning & frukost Sport 1 juni Slottsskogen, Göteborg Jazzkväll på
-        Vasateatern Konsert 3 juni Vasateatern, Göteborg Gratis & prisvärt Hitta
-        massor av evenemang som är gratis eller snälla mot plånboken. För alla
-        åldrar Aktiviteter för både stora och små - hitta något som passar hela
-        familjen. Nära dig Upptäck evenemang i ditt område och stöd lokala
-        arrangörer.
-      </main>
-
-      <!-- Footer -->
-      <footer>
-        Evently Evently samlar lokala evenemang så att du enkelt kan upptäcka,
-        planera och dela upplevelser som berikar din vardag. Utforska Alla
-        evenemang Kategorier Helgens tips Populära Om Evently Om oss För
-        arrangörer Vanliga frågor Nyheter Kontakt info@evently.se 031-123 45 67
-        Stora Badhusgatan 18 411 21 Göteborg
-      </footer>
     </div>
   </body>
 </html>
