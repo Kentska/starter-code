@@ -285,14 +285,22 @@ p {
 .search {
   width: 100%;
   background-color: var(--purple-100);
-  padding: 4rem;
+  padding-block: 3rem;
 }
 
 .search-wrapper {
   width: 100%;
-  max-width: 1290px;
+  max-width: 450px;
   margin: 0 auto;
   background-color: var(--purple-100);
+  padding-inline: 1rem;
+}
+
+.search-wrapper h2 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+  color: var(--gray-900);
 }
 
 .search-form {
@@ -333,6 +341,7 @@ p {
   max-width: 450px;
   margin: 0 auto;
   padding-inline: 1rem;
+  padding-bottom: 1.5rem;
 }
 
 .popular-header {
@@ -448,6 +457,63 @@ p {
   font-size: 0.875rem;
   color: var(--gray-600);
 }
+.free {
+  background-color: var(--mint-50);
+}
+.free-wrapper {
+  display: grid;
+  grid-template-columns: 1fr;
+  justify-items: center;
+  gap: 4rem;
+  width: 100%;
+  max-width: 450px;
+  margin: 0 auto;
+  padding-block: 3rem;
+}
+.free-text {
+  display: contents;
+}
+
+.free-card {
+  background-color: var(--mint-50);
+  display: grid;
+  grid-template-columns: 1fr;
+  place-items: center;
+  max-width: 32ch;
+  gap: 1rem;
+}
+.free-card h2 {
+  font-size: 1.25rem;
+  text-align: center;
+  font-weight: bold;
+}
+.free-card p {
+  text-align: center;
+}
+.ticket {
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  background-color: var(--mint-200);
+  border-radius: 50%;
+}
+.people {
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  background-color: var(--mint-200);
+  border-radius: 50%;
+}
+.location {
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  background-color: var(--mint-200);
+  border-radius: 50%;
+}
 
 /* ====================================*/
 @media (min-width: 768px) {
@@ -463,6 +529,10 @@ p {
   }
   .hero-description {
     max-width: 75ch;
+  }
+  .search-wrapper {
+    max-width: 800px;
+    padding-inline: 2rem;
   }
   .search-form {
     grid-template-columns: repeat(10, 1fr);
@@ -485,6 +555,11 @@ p {
     padding-inline: 0;
     gap: 1.75rem;
   }
+  .free-wrapper {
+    grid-template-columns: repeat(3, 1fr);
+    max-width: 768px;
+    padding-inline: 0;
+  }
 }
 
 /* ====================================*/
@@ -499,6 +574,10 @@ p {
   }
   .btn-hamburger {
     display: none;
+  }
+  .search-wrapper {
+    max-width: 1290px;
+    padding-inline: 0;
   }
   .search-form {
     grid-template-columns: 2fr 1fr 1fr auto;
@@ -528,6 +607,35 @@ p {
     max-width: 1290px;
     padding-inline: 0;
     gap: 2rem;
+  }
+  .free-wrapper {
+    grid-template-columns: repeat(3, 1fr);
+    max-width: 1290px;
+    padding-inline: 0;
+  }
+  .free-card {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    text-align: left;
+    max-width: none;
+    gap: 2rem;
+  }
+  .free-card h2 {
+    text-align: left;
+    margin-bottom: 0.25rem;
+  }
+  .free-card p {
+    text-align: left;
+    max-width: 32ch;
+  }
+  .free-text {
+    display: block;
+  }
+  .ticket,
+  .people,
+  .location {
+    flex-shrink: 0;
   }
 }
 /* Kevin Powell's content-grid layout pattern */
